@@ -1,0 +1,35 @@
+{
+  "name": "bot-telegram-curriculo",
+  "version": "1.0.0",
+  "description": "An AI-powered Telegram Bot to dynamically adapt and customize your resume (PDF) for specific job descriptions.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx index.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "telegram-bot",
+    "resume-builder",
+    "resume-parser",
+    "ai",
+    "deepseek",
+    "puppeteer",
+    "pdf-generation"
+  ],
+  "author": "Renan Costa <renan.costa2098@gmail.com>",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "openai": "^6.42.0",
+    "puppeteer": "^25.1.0",
+    "telegraf": "^4.16.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}

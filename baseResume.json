@@ -1,0 +1,60 @@
+{
+  "personalInfo": {
+    "name": "John Doe",
+    "role": "Software Engineer (Full-Stack / Backend)",
+    "location": "San Francisco, CA",
+    "email": "johndoe@example.com",
+    "phone": "+1 (555) 019-2834",
+    "linkedin": "linkedin.com/in/johndoe",
+    "github": "github.com/johndoe"
+  },
+  "summary": "Experienced Software Engineer specialized in designing and building scalable microservices, web applications, and real-time systems. Proven track record of optimizing backend performance, designing REST/WebSocket APIs, and working with modern frontend frameworks.",
+  "experiences": [
+    {
+      "company": "Acme Corporation",
+      "role": "Senior Full-Stack Developer",
+      "period": "2023 - Present",
+      "achievements": [
+        "Led a team of 4 engineers in migrating a monolithic web application into a microservices architecture, reducing deployment times by 40%.",
+        "Designed and implemented real-time dashboards utilizing Node.js, React, and WebSockets to handle thousands of concurrent updates.",
+        "Optimized database queries and integrated Redis caching, reducing overall API endpoint latency by 50%."
+      ]
+    },
+    {
+      "company": "Tech Innovations Inc.",
+      "role": "Software Engineer",
+      "period": "2021 - 2023",
+      "achievements": [
+        "Developed and maintained RESTful APIs in Node.js and TypeScript, serving over 100,000 monthly active users.",
+        "Created reusable component libraries using React and Tailwind CSS, improving UI development speed across teams by 30%.",
+        "Implemented automated testing suites with Jest, increasing backend code coverage from 45% to 85%."
+      ]
+    }
+  ],
+  "skills": [
+    "TypeScript", "JavaScript", "Python", "SQL", "NoSQL",
+    "Node.js", "Express.js", "REST APIs", "Microservices", "WebSockets",
+    "React", "Redux", "Zustand", "HTML5", "CSS3",
+    "PostgreSQL", "MongoDB", "Redis",
+    "Docker", "Git", "CI/CD", "Jest"
+  ],
+  "education": [
+    {
+      "institution": "State University of Science",
+      "course": "Bachelor of Science in Computer Science",
+      "graduation": "2017 - 2021"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Collaborative Task Manager",
+      "period": "2023",
+      "description": "A real-time Kanban board system supporting live collaborative edits, instant notifications, and user permission roles. Built with React, Node.js, and Socket.io."
+    },
+    {
+      "name": "E-Commerce Analytics Engine",
+      "period": "2022",
+      "description": "An asynchronous data processing pipeline that ingests sales events and displays aggregated metrics in a dashboard. Containerized with Docker and powered by Redis queues."
+    }
+  ]
+}
